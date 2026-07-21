@@ -17,6 +17,12 @@ The current browser prototype demonstrates four connected modules:
 
 The public Build Week demo uses a synthetic project called **Aurora North**. It was inspired by document-control and decision work performed for Portneuf Gold, but contains no confidential Portneuf identifiers, coordinates, maps, technical interpretations, value scenarios, investor communications or personal information.
 
+## Public links
+
+- **Live demo:** https://njexplorationinc.github.io/mineready/
+- **Public demo video:** https://youtu.be/LfAd2HOCVB8
+- **Source repository:** https://github.com/NJExplorationinc/mineready
+
 ## Run locally
 
 No build step or API key is required for the prototype.
@@ -51,7 +57,7 @@ See `PRODUCT_ARCHITECTURE.md` for the lifecycle, authority model and decision re
 
 Codex was used to review, analyze and redraft owner-provided technical, financial and legal materials; reconcile cross-document inconsistencies; structure the operating model; design and develop the prototype; test the application; build the presentation; and prepare the submission package.
 
-The entry is being prepared for the GPT-5.6 Build Week challenge. Before final submission, the entrant must use `/status` in the build session and capture confirmation of the active model. This repository does not independently certify the runtime model.
+The entry was prepared for the GPT-5.6 Build Week challenge. Retained interface evidence shows ChatGPT Work with GPT-5.6 Sol selected and Effort Max. This repository does not independently certify runtime execution.
 
 High-risk prototype checks are deterministic and explainable. A production version would add secure ingestion, evidence-constrained OpenAI Responses API calls, page-level citations, identity and approval controls, integrations and a company-owned persistent ledger.
 
@@ -68,4 +74,3 @@ The synthetic demo is not a technical report, mineral resource estimate, investm
 ## Licence
 
 MIT — Copyright 2026 NJ&Exploration, Inc.
-

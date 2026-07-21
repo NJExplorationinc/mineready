@@ -55,7 +55,7 @@ Codex was used across the complete build loop:
 - tested JavaScript, rendered and visually inspected the presentation; and
 - prepared the repository, demo script and submission materials.
 
-The challenge stack is Codex plus GPT-5.6, with the final active-model confirmation to be captured by the entrant through `/status` before submission. The current prototype is a client-side demonstration. A production build would combine deterministic controls with secure, evidence-constrained OpenAI Responses API workflows and human approval.
+The challenge stack is Codex plus GPT-5.6. The retained model-selector evidence shows ChatGPT Work with GPT-5.6 Sol selected and Effort Max. The current prototype is a client-side demonstration. A production build would combine deterministic controls with secure, evidence-constrained OpenAI Responses API workflows and human approval.
 
 ## Challenges
 
@@ -90,13 +90,12 @@ Every correction becomes project intelligence.
 
 Codex · GPT-5.6 challenge workflow · HTML · CSS · JavaScript
 
-## Links to complete
+## Links
 
-- Live demo: `[ADD URL]`
-- Repository: `[ADD GITHUB URL]`
-- Public YouTube demo: `[ADD VIDEO URL]`
+- Live demo: https://njexplorationinc.github.io/mineready/
+- Repository: https://github.com/NJExplorationinc/mineready
+- Public YouTube demo: https://youtu.be/LfAd2HOCVB8
 
 ## Disclosure
 
 All source project facts were supplied by the owner. Codex reviewed, analyzed and redrafted the supplied information and created the application and submission materials. Neither Codex nor OpenAI independently verified mineral title, geology, assays, resources, reserves, recovery, valuation, legal status, tax treatment or investor suitability. This prototype is not a technical report or investment advice.
-

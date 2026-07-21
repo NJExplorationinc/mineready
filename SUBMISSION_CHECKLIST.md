@@ -16,32 +16,33 @@
 
 ## Actions only the entrant can complete
 
-- [ ] Open the final build session and run `/status`; capture confirmation that the active model satisfies the GPT-5.6 requirement.
+- [x] Capture direct model-selector evidence showing ChatGPT Work, GPT-5.6 Sol and Effort Max.
 - [ ] Run `/feedback` in the session where most core functionality was built; copy the resulting Codex Session ID.
-- [ ] Create a GitHub repository and upload the contents of this package.
-- [ ] Keep the repository public with the included MIT licence, **or** keep it private and grant the access required by the official rules.
-- [ ] Publish the static demo and copy the public URL.
-- [ ] Record the narrated demo using `DEMO_SCRIPT.md`; keep it under three minutes and include audio.
-- [ ] Upload the video to YouTube as Public or Unlisted and verify that it opens without sign-in.
-- [ ] Add the live-demo, repository and YouTube URLs to `DEVPOST_SUBMISSION.md` and the Devpost form.
+- [x] Create a GitHub repository and upload the contents of this package.
+- [x] Keep the repository public with the included MIT licence.
+- [x] Publish the static demo and copy the public URL.
+- [x] Complete the narrated demo using `DEMO_SCRIPT.md`; final duration is 2:57.9 with audible narration.
+- [x] Upload the verified 2:57.97 video to YouTube as Public and verify that it opens without sign-in and plays through the end.
+- [x] Add the live-demo, repository and YouTube URLs to `DEVPOST_SUBMISSION.md`.
+- [ ] Add the live-demo, repository and YouTube URLs to the Devpost form.
 - [ ] Enter the Codex Session ID in the required `/feedback` field.
 - [ ] Preview every field, accept the official terms and submit before the deadline.
 - [ ] Reopen the submitted page in a private browser window and verify all links.
 
 ## Public-data check
 
-- [ ] No real licence numbers or coordinates.
-- [ ] No confidential maps, plates, sections or raw technical interpretations.
-- [ ] No investor identities, communications or personal information.
-- [ ] No Portneuf quantity, recovery, in-ground value or project valuation scenarios.
-- [ ] No claim that Codex or OpenAI independently verified the project.
-- [ ] No claim that MineReady replaces a Qualified Person, legal counsel, HSE authority or accountable management.
+- [x] No real licence numbers or coordinates.
+- [x] No confidential maps, plates, sections or raw technical interpretations.
+- [x] No investor identities, communications or personal information.
+- [x] No Portneuf quantity, recovery, in-ground value or project valuation scenarios.
+- [x] No claim that Codex or OpenAI independently verified the project.
+- [x] No claim that MineReady replaces a Qualified Person, legal counsel, HSE authority or accountable management.
 
 ## Final consistency check
 
-- [ ] The project is called **MineReady** everywhere; **MineReady DD** is described as the first module.
-- [ ] All visible numbers in the public demo are identified as synthetic.
-- [ ] The video shows both the working prototype and how Codex plus GPT-5.6 were used.
-- [ ] The README contains setup, sample-data context, key decisions and Codex use.
-- [ ] The presentation, Devpost text, README and video use the same product promise: continuous project intelligence with human authority at every gate.
-
+- [x] The project is called **MineReady** everywhere; **MineReady DD** is described as the first module.
+- [x] All visible numbers in the public demo are identified as synthetic.
+- [x] The video explains the prototype workflow and shows how Codex plus GPT-5.6 were used.
+- [x] The README contains setup, sample-data context, key decisions and Codex use.
+- [x] The presentation, Devpost text, README and video use the same product promise: continuous project intelligence with human authority at every gate.
+- [x] Demo video presents the working synthetic prototype and its core interactions.

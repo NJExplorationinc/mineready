@@ -6,8 +6,10 @@
 - [x] Primary 16:9 representative portrait prepared.
 - [x] Secondary 16:9 founder/project-work portrait prepared.
 - [x] Personalized narration script prepared.
-- [ ] Ten numbered narration recordings required.
+- [x] Ten numbered narration recordings received, de-duplicated and normalized.
 - [x] GPT-5.6 Sol / Max model-selector screenshot received and checked.
+- [x] Final 1920×1080 narrated MP4 completed at 2:57.9.
+- [x] Timed English SRT captions prepared for optional YouTube upload.
 - [ ] `/feedback` Codex Session ID required for the submission form.
 
 ## Required from the entrant
@@ -26,15 +28,15 @@ Preferred characteristics:
 
 The processed primary photograph will be used at the opening and closing. The processed secondary photograph will be used as a short founder/project-work transition. A still-image pan and zoom is sufficient; a synthetic talking-avatar effect is not required.
 
-### 2. Narration audio — still required
+### 2. Narration audio — completed
 
-Recommended: Rashid Gabitov reads the final English script in his own voice.
+Rashid Gabitov recorded all ten sections of the final English script in his own voice. The files were checked for duplicate audio, normalized and assembled into the final master.
 
 - Record in a quiet room using a phone voice recorder.
 - Leave one second of silence before the first sentence and after the final sentence.
 - Read naturally; small pauses between sections make editing easier.
 - WAV, M4A or MP3 is acceptable.
-- Record ten numbered section files in the order listed in `VOICE_RECORDING_AND_MODEL_PROOF_GUIDE.md`.
+- The final master uses the verified ten-file sequence listed in `VOICE_RECORDING_AND_MODEL_PROOF_GUIDE.md`.
 
 ### 3. Build evidence
 
@@ -46,6 +48,8 @@ Recommended: Rashid Gabitov reads the final English script in his own voice.
 - ten-slide MineReady presentation;
 - synthetic browser prototype;
 - personalized English narration script;
+- verified final narrated video master, delivered separately as `MineReady_YouTube_Master_VERIFIED_2m58s.mp4`;
+- selectable English captions in `assets/MineReady_Build_Week_Demo_English_Captions.srt`;
 - exact visual timeline;
 - title and lower-third wording;
 - confidentiality exclusions; and
@@ -56,7 +60,7 @@ Recommended: Rashid Gabitov reads the final English script in his own voice.
 - 1920×1080 landscape MP4;
 - total duration below three minutes;
 - audible narration;
-- burned-in English captions;
+- optional English captions supplied as a timed SRT rather than burned into the master;
 - no confidential Portneuf material;
 - no unsupported verification, resource, reserve or valuation claim;
 - portrait and company name displayed correctly; and
